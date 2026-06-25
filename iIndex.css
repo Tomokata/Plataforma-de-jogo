@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    /* Gradiente de fundo misturando preto profundo e azul escuro */
+    background: linear-gradient(135deg, #090a0f 0%, #0d1b2a 50%, #1b263b 100%);
+    color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+ /*  Header (Título do Jogo)*/
+
+header {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+#titulo {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    /* Gradiente no texto: mistura de Azul Brilhante e Amarelo Ouro */
+    background: linear-gradient(45deg, #00b4d8, #f9c74f);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.5));
+}
+
+
+/* Container Principal */
+  
+main {
+    width: 100%;
+    max-width: 550px;
+}
+
+#container {
+    background: rgba(15, 23, 42, 0.8); /* Fundo preto/azul translúcido */
+    border: 1px solid rgba(0, 180, 216, 0.2); /* Borda sutil azul */
+    border-radius: 16px;
+    padding: 40px 30px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px); /* Efeito de vidro fosco */
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: #f9c74f; /* Amarelo em destaque */
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+/* Formulários e Elementos de Entrada* */
+input[type="number"] {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.1rem;
+    border: 2px solid #1e293b;
+    border-radius: 8px;
+    background-color: #0f172a;
+    color: #fff;
+    text-align: center;
+    outline: none;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+/* Efeito de foco no input: brilha em azul */
+input[type="number"]:focus {
+    border-color: #00b4d8;
+    box-shadow: 0 0 12px rgba(0, 180, 216, 0.4);
+}
+
+/* Remove as setinhas padrão do input do tipo number */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Botão de Ação */
+#botao {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    /* Gradiente vibrante do Azul para o Amarelo */
+    background: linear-gradient(90deg, #0077b6 0%, #00b4d8 50%, #f9c74f 100%);
+    background-size: 200% auto; /* Permite o efeito de animação no hover */
+    color: #05050a; /* Texto escuro para contraste */
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 15px rgba(0, 180, 216, 0.3);
+}
+
+#botao:hover {
+    background-position: right center; /* Move o gradiente para revelar mais o amarelo */
+    box-shadow: 0 6px 20px rgba(249, 199, 79, 0.4);
+    transform: translateY(-2px);
+}
+
+#botao:active {
+    transform: translateY(1px);
+}
+
+/*Seção de Resultados (Mensagens do JavaScript)*/
+#textoPalpite, #chances {
+    margin-top: 20px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 10px;
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+/* Cor especial para destacar as chances restantes */
+#chances {
+    color: #f9c74f; 
+    border-left: 4px solid #f9c74f;
+}
+
+#textoPalpite {
+    color: #00b4d8;
+    border-left: 4px solid #00b4d8;
+}
